@@ -1,0 +1,81 @@
+Project 1
+[main image placeholder]
+Title: Gym / Fitness Center Management System
+Techstack: PHP Laravel, Inertia React JS, Filament, Midtrans
+Description:
+Architected and build full gym management system including its own CMS, features including:
+- Membership package period calculation and for user to registration or extend membership
+- Member visit record
+- Booking a gym class (Zumba class, yoga class, spinning class, etc.)
+- Personal trainer booking and training tracking management system 
+All payment of membership, class booking, and personal trainer handled using midtrans payment gateway
+[image-1 placeholder]
+[image-2 placeholder]
+[image-3 placeholder]
+[image-4 placeholder]
+[image-5 placeholder]
+[image-6 placeholder]
+[image-7 placeholder]
+[image-8 placeholder]
+[image-9 placeholder]
+[image-10 placeholder]
+
+Project 2
+[main image placeholder]
+Title: Civil Laboratory Testing Reservation System
+Techstack: PHP Laravel, Inertia React JS, Filament
+Description:
+Designed and implemented an end-to-end reservation system for unsoed's civil engineering laboratory testing. Handled 100+ monthly reservations and reduced manual coordination by integrating approval workflows, payment handling, progress tracking, and automated client notifications.
+[image-1 placeholder]
+[image-2 placeholder]
+[image-3 placeholder]
+[image-4 placeholder]
+[image-5 placeholder]
+[image-6 placeholder]
+[image-7 placeholder]
+[image-8 placeholder]
+[image-9 placeholder]
+[image-10 placeholder]
+
+Project 3
+[main image placeholder]
+Title: Dezoit Jersey Company Profile
+Techstack: PHP Laravel, Inertia React JS, Filament
+Description:
+Create a company profile website for a Jersey Brand "Dezoit" including its own cms, consisting 4 pages including:
+- homepage: information about the jersey brand
+- gallery: jersey model showoff
+- portfolio: client that has been handled by the jersey brand
+- catalog: for showing off jersey type and package and dynamically linked to the WhatsApp number based on the package type (example: https://wa.me/6282323369674?text=Halo,%20saya%20tertarik%20dengan%20paket%20TIPE%20A.%20Bisakah%20Anda%20memberikan%20informasi%20lebih%20lanjut?), and also including the procedure of booking or create a jersey
+[image-1 placeholder]
+[image-2 placeholder]
+[image-3 placeholder]
+[image-4 placeholder]
+[image-5 placeholder]
+[image-6 placeholder]
+
+Project 4
+[main image placeholder]
+Title: Village on Mars Company Profile
+Techstack: PHP Laravel, Inertia React JS, Filament
+Description: 
+Create a dynamic company profile website for a coconut sugar brand "Village on Mars" (VOM) including its own CMS, consisting 8 pages including:
+- Homepage: normal information about the product
+- Article: a list of articles
+- Article {id}: an article page using wysiwyg editor
+- Katalog: a list of coconut sugar product
+- Katalog {id}: a detail page of coconut sugar product
+- Galeri: a page for showing-off coconut sugar product images
+- FAQ: contain frequently asked questions
+- Testimoni: list cards showing from people testimony of vom coconut sugar product
+Screenshow Showoff:
+[image-1 placeholder]
+[image-2 placeholder]
+[image-3 placeholder]
+[image-4 placeholder]
+[image-5 placeholder]
+[image-6 placeholder]
+[image-7 placeholder]
+[image-8 placeholder]
+[image-9 placeholder]
+[image-10 placeholder]
